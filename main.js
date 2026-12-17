@@ -77,7 +77,7 @@
   const reflections = [
     {
       quote:
-        '“Before Echo K9, taking our Malinois onto forest trails felt like managing a constant emergency. Within six weeks, he was heeling calmly off-leash past hikers and deer. The change wasn’t just in him—it was in how clearly we learned to communicate.”',
+        '“Before Echo Protocol K9, taking our Malinois onto forest trails felt like managing a constant emergency. Within six weeks, he was heeling calmly off-leash past hikers and deer. The change wasn’t just in him—it was in how clearly we learned to communicate.”',
       author: 'Marcus H.',
       detail: 'Belgian Malinois · Off-Leash & Field Reliability',
     },
